@@ -1,9 +1,10 @@
-### Hello There! 👋  
+### Hey, I'm Yazan! 👋  
 <br />
-- 🔭 I’m currently working as a Software Engineer/ GenAI developer with expertise in backend and frontend development, UI/UX design.<br /><br />
-- 🔭 I’ve been involved in end-to-end project ownership, from design to implementation, and have a track record of developing robust and efficient software systems.<br /><br />
-- 🌱 I’m constantly learning and recently completed a cybersecurity course from Google to enhance my skills further.<br /><br />
-- 💬 Ask me about topics related to software engineering, UI/UX design, and cybersecurity.<br /><br />
-- 📫 How to reach me: Email - yazansharawi25@gmail.com | LinkedIn - https://www.linkedin.com/in/yazan-sharawi/<br />
-
+- 🚀 I’m a software engineer who somehow ended up in growth. Currently working as a Growth Engineer at [Proxidize](https://proxidize.com/), previously at PwC Middle East.<br /><br />
+- 🛠️ I build AI agents, internal tools, and automations that solve real business problems across engineering, marketing, and sales.<br /><br />
+- 🧠 I’m currently exploring AI agents, MCP, Answer Engine Optimization (AEO), and growth engineering.<br /><br />
+- 🌱 I’m building [Scovra](https://scovra.xyz/) on the side, helping technical founders discover the right creators to market their products.<br /><br />
+- 💬 Ask me about software engineering, AI, startups, product development, and growth.<br /><br />
+- 🧱 Fun fact: I’m a former LEGO champion, and I still take building things very seriously.<br /><br />
+- 📫 How to reach me: [Email](mailto:yazansharawi25@gmail.com) | [LinkedIn](https://www.linkedin.com/in/yazan-sharawi/) | [X](https://x.com/Sharawi877)<br />
 
